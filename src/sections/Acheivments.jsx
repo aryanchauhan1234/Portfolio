@@ -19,11 +19,11 @@ export default function Achievements() {
       link: "https://codeforces.com/profile/THE_ArYaN_CoDeR", // Replace with real CF profile
     },
     {
-      title: "LeetCode Achiever – 500+ Problems Solved",
+      title: "LeetCode Achiever – 950+ Problems Solved",
       description:
         "Focused on mastering Data Structures and Algorithms.",
       img: "assets/leetpro.png",
-      link: "https://leetcode.com/u/Aryan--1--/", 
+      link: "https://leetcode.com/u/aryanchauhan1234__/", 
     },
     {
       title: "Codolio – Global Rank 1120",
